@@ -1,5 +1,6 @@
 model = "deepseek-v4-flash"
-model_auto_compact_token_limit = 150000
+model_context_window = 1048576
+model_auto_compact_token_limit = 900000
 
 [env]
 OPENAI_API_KEY = "YOUR_DEEPSEEK_API_KEY"
